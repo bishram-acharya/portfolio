@@ -917,6 +917,10 @@
 
 </style>
 <style>
+/* Separate adjacent publications while retaining the existing visual style. */
+.pub-card + .pub-card { margin-top: 2rem; }
+.pub-venue { flex-wrap: wrap; }
+
 /* Give the current position its own row before the previous roles. */
 #experience .timeline-item:first-child {
     grid-column: 1 / -1;
@@ -1024,6 +1028,19 @@
         <div class="container">
             <div class="section-header">
                 <h2>Publications</h2>
+            </div>
+            <div class="pub-card">
+                <div class="pub-venue">AAAI 2027 · Main Conference — AI for Social Impact Track · Acceptance Rate: 20%</div>
+                <div class="pub-title">CS-JEPA: Cross-Sweep Latent Predictive Self-Supervision for Label-Efficient and Domain-Robust Blind Sweep Obstetric Ultrasound</div>
+                <div class="pub-authors">
+                    <strong>Bishram Acharya</strong>, Prasiddha Bhandari, Nishant Luitel, Bishesh Khanal
+                    &nbsp;·&nbsp; <span style="font-style:italic;">To appear in Proceedings of the AAAI Conference on Artificial Intelligence</span>
+                </div>
+                <a href="https://github.com/naamiinepal/cs-jepa" target="_blank" rel="noopener noreferrer" class="pub-link">Code ↗</a>
+                <ul class="pub-bullets">
+                    <li>Proposed CS-JEPA, a domain-specific adaptation of V-JEPA that introduces a novel <strong>cross-video predictive objective to align patient-level representations across multiple ultrasound videos of the same patient</strong>, encouraging the model to learn shared fetal anatomy and dynamics while suppressing acquisition-specific noise</li>
+                    <li><strong>Conducted the first large-scale pretraining on blind sweep obstetric ultrasound</strong> (42K videos, 7.7K studies); our proposed method outperformed competitive SSL and supervised baselines across four downstream clinical tasks, with strong cross-continent zero- and few-shot transfer</li>
+                </ul>
             </div>
             <div class="pub-card">
                 <div class="pub-venue">MIDL 2026 · Feb 2026</div>
