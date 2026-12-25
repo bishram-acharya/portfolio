@@ -919,7 +919,14 @@
 <style>
 /* Separate adjacent publications while retaining the existing visual style. */
 .pub-card + .pub-card { margin-top: 2rem; }
-.pub-venue { flex-wrap: wrap; }
+.pub-title { font-size: 1.65rem; line-height: 1.3; }
+.pub-authors { font-size: 1rem; line-height: 1.7; }
+.pub-venue { flex-wrap: wrap; font-size: 0.95rem; line-height: 1.6; }
+@media (max-width: 760px) {
+    .pub-title { font-size: 1.25rem; }
+    .pub-authors { font-size: 0.95rem; }
+    .pub-venue { font-size: 0.875rem; }
+}
 
 /* Give the current position its own row before the previous roles. */
 #experience .timeline-item:first-child {
